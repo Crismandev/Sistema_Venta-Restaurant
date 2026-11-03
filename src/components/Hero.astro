@@ -1,0 +1,33 @@
+---
+import { srcset, type PictureSet } from '../lib/images';
+
+interface Props {
+  image: PictureSet;
+  title: string;
+  subtitle: string;
+}
+
+const { image, title, subtitle } = Astro.props;
+const avif = srcset(image.avif);
+const webp = srcset(image.webp);
+const fallback = image.webp[image.webp.length - 1]?.src ?? image.avif[0]?.src;
+---
+
+<section class="hero">
+  <picture class="hero-media">
+    <source type="image/avif" srcset={avif} sizes="100vw" />
+    <source type="image/webp" srcset={webp} sizes="100vw" />
+    <img
+      src={fallback}
+      alt=""
+      width={image.width}
+      height={image.height}
+      fetchpriority="high"
+      decoding="async"
+    />
+  </picture>
+  <div class="hero-content">
+    <h2>{title}</h2>
+    <p>{subtitle}</p>
+  </div>
+</section>

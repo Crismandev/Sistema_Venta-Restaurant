@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "slug": "hamburguesa-clasica",
+    "category": "Hamburguesas",
+    "name": "Hamburguesa Clásica",
+    "price": 12,
+    "image": "hamburguesa-clasica",
+    "available": true,
+    "sort": 1
+  },
+  {
+    "id": 2,
+    "slug": "hamburguesa-royal",
+    "category": "Hamburguesas",
+    "name": "Hamburguesa Royal (Huevo y Queso)",
+    "price": 15,
+    "image": "hamburguesa-royal",
+    "available": true,
+    "sort": 2
+  },
+  {
+    "id": 3,
+    "slug": "hamburguesa-pobre",
+    "category": "Hamburguesas",
+    "name": "Hamburguesa a lo Pobre",
+    "price": 18.5,
+    "image": "hamburguesa-pobre",
+    "available": true,
+    "sort": 3
+  },
+  {
+    "id": 4,
+    "slug": "hamburguesa-doble",
+    "category": "Hamburguesas",
+    "name": "Hamburguesa Doble Carne",
+    "price": 19,
+    "image": "hamburguesa-doble",
+    "available": true,
+    "sort": 4
+  },
+  {
+    "id": 5,
+    "slug": "hamburguesa-pollo",
+    "category": "Hamburguesas",
+    "name": "Hamburguesa de Pollo Crispy",
+    "price": 16,
+    "image": "hamburguesa-pollo",
+    "available": true,
+    "sort": 5
+  },
+  {
+    "id": 6,
+    "slug": "sanguche-lomo",
+    "category": "Sánguches",
+    "name": "Sánguche de Lomo Saltado",
+    "price": 20,
+    "image": "sanguche-lomo",
+    "available": true,
+    "sort": 6
+  },
+  {
+    "id": 7,
+    "slug": "sanguche-pollo",
+    "category": "Sánguches",
+    "name": "Sánguche de Pollo a la Brasa",
+    "price": 15,
+    "image": "sanguche-pollo",
+    "available": true,
+    "sort": 7
+  },
+  {
+    "id": 8,
+    "slug": "choripan",
+    "category": "Sánguches",
+    "name": "Choripán Clásico",
+    "price": 13,
+    "image": "choripan",
+    "available": true,
+    "sort": 8
+  },
+  {
+    "id": 9,
+    "slug": "butifarra",
+    "category": "Sánguches",
+    "name": "Butifarra con Zarza Criolla",
+    "price": 12,
+    "image": "butifarra",
+    "available": true,
+    "sort": 9
+  },
+  {
+    "id": 10,
+    "slug": "salchipapa",
+    "category": "Papas y Más",
+    "name": "Salchipapa Clásica",
+    "price": 14,
+    "image": "salchipapa",
+    "available": true,
+    "sort": 10
+  },
+  {
+    "id": 11,
+    "slug": "salchipollo",
+    "category": "Papas y Más",
+    "name": "Salchipollo",
+    "price": 16,
+    "image": "salchipollo",
+    "available": true,
+    "sort": 11
+  },
+  {
+    "id": 12,
+    "slug": "papas-cheddar",
+    "category": "Papas y Más",
+    "name": "Papas Fritas con Cheddar y Tocino",
+    "price": 18,
+    "image": "papas-cheddar",
+    "available": true,
+    "sort": 12
+  },
+  {
+    "id": 13,
+    "slug": "alitas-bbq",
+    "category": "Papas y Más",
+    "name": "Alitas BBQ x6",
+    "price": 20,
+    "image": "alitas-bbq",
+    "available": true,
+    "sort": 13
+  },
+  {
+    "id": 14,
+    "slug": "alitas-picantes",
+    "category": "Papas y Más",
+    "name": "Alitas Picantes x6",
+    "price": 20,
+    "image": "alitas-picantes",
+    "available": true,
+    "sort": 14
+  },
+  {
+    "id": 15,
+    "slug": "tequenos",
+    "category": "Papas y Más",
+    "name": "Tequeños de Queso x6",
+    "price": 15,
+    "image": "tequenos",
+    "available": true,
+    "sort": 15
+  },
+  {
+    "id": 17,
+    "slug": "anticuchos",
+    "category": "Brochetas y Parrilla",
+    "name": "Anticuchos de Corazón",
+    "price": 18,
+    "image": "anticuchos",
+    "available": true,
+    "sort": 16
+  },
+  {
+    "id": 18,
+    "slug": "brocheta-pollo",
+    "category": "Brochetas y Parrilla",
+    "name": "Brocheta de Pollo",
+    "price": 16,
+    "image": "brocheta-pollo",
+    "available": true,
+    "sort": 17
+  },
+  {
+    "id": 19,
+    "slug": "mollejas",
+    "category": "Brochetas y Parrilla",
+    "name": "Mollejitas a la Parrilla",
+    "price": 17,
+    "image": "mollejas",
+    "available": true,
+    "sort": 18
+  },
+  {
+    "id": 22,
+    "slug": "hot-dog",
+    "category": "Brochetas y Parrilla",
+    "name": "Hot Dog Clásico",
+    "price": 8,
+    "image": "hot-dog",
+    "available": true,
+    "sort": 19
+  },
+  {
+    "id": 23,
+    "slug": "inca-kola",
+    "category": "Bebidas",
+    "name": "Inca Kola 500ml",
+    "price": 5,
+    "image": "inca-kola",
+    "available": true,
+    "sort": 20
+  },
+  {
+    "id": 24,
+    "slug": "coca-cola",
+    "category": "Bebidas",
+    "name": "Coca-Cola 500ml",
+    "price": 5,
+    "image": "coca-cola",
+    "available": true,
+    "sort": 21
+  },
+  {
+    "id": 25,
+    "slug": "chicha-morada",
+    "category": "Bebidas",
+    "name": "Chicha Morada (Vaso)",
+    "price": 7,
+    "image": "chicha-morada",
+    "available": true,
+    "sort": 22
+  },
+  {
+    "id": 26,
+    "slug": "maracuya",
+    "category": "Bebidas",
+    "name": "Jugo de Maracuyá (Vaso)",
+    "price": 7,
+    "image": "maracuya",
+    "available": true,
+    "sort": 23
+  },
+  {
+    "id": 27,
+    "slug": "cebada",
+    "category": "Bebidas",
+    "name": "Cebada (Vaso)",
+    "price": 6,
+    "image": "cebada",
+    "available": true,
+    "sort": 24
+  }
+]

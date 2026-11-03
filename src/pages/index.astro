@@ -1,0 +1,62 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import Footer from '../components/Footer.astro';
+import ProductCard from '../components/ProductCard.astro';
+import CartIsland from '../components/CartIsland';
+import { getMenuRepo } from '../lib/repo';
+import { site, WHATSAPP_NUMBER } from '../config';
+import { categoryFilterCss, categorySlug } from '../lib/filters';
+import { srcset, type ImageManifest } from '../lib/images';
+import manifestJson from '../data/images.manifest.json';
+
+const manifest = manifestJson as ImageManifest;
+const repo = getMenuRepo();
+const dishes = await repo.listDishes();
+const categories = await repo.listCategories();
+const filterCss = categoryFilterCss(categories);
+const products = dishes.map((dish) => ({ id: dish.id, name: dish.name, price: dish.price }));
+
+for (const dish of dishes) {
+  if (!manifest.dishes[dish.image]) {
+    throw new Error(`Falta la imagen de ${dish.image} en images.manifest.json`);
+  }
+}
+---
+
+<Base
+  ogImage={manifest.og.src}
+  preload={{ srcset: srcset(manifest.hero.avif), fallback: manifest.hero.avif[0]?.src ?? manifest.hero.webp[0].src }}
+>
+  <Fragment slot="head">
+    <style is:inline set:html={filterCss}></style>
+  </Fragment>
+  <Header />
+  <main id="carta">
+    <Hero image={manifest.hero} title={site.hero.title} subtitle={site.hero.subtitle} />
+    <div class="container">
+      <div id="menu-root">
+        <input class="sr-only" type="radio" name="category" id="cat-todos" checked />
+        {
+          categories.map((category) => (
+            <input class="sr-only" type="radio" name="category" id={`cat-${categorySlug(category)}`} />
+          ))
+        }
+        <nav class="category-filters" aria-label="Filtrar por categoría">
+          <label for="cat-todos">Todos</label>
+          {categories.map((category) => <label for={`cat-${categorySlug(category)}`}>{category}</label>)}
+        </nav>
+        <section class="product-grid" aria-label="Platos">
+          {
+            dishes.map((dish) => (
+              <ProductCard dish={dish} picture={manifest.dishes[dish.image]} />
+            ))
+          }
+        </section>
+      </div>
+    </div>
+  </main>
+  <Footer credit={site.credit} />
+  <CartIsland client:load products={products} phone={WHATSAPP_NUMBER} restaurant={site.name} />
+</Base>

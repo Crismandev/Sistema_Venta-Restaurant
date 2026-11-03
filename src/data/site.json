@@ -1,0 +1,12 @@
+{
+  "name": "Grill Master",
+  "title": "Grill Master - Sabor que Atrapa",
+  "description": "Carta digital de Grill Master. Hamburguesas, sánguches, parrilla y bebidas. Arma tu pedido y envíalo por WhatsApp.",
+  "whatsapp": "+51904032964",
+  "currency": "S/",
+  "hero": {
+    "title": "El Sabor que te Hace Volver",
+    "subtitle": "Hechas con pasión, devoradas con ganas."
+  },
+  "credit": "Pixelia.web"
+}

@@ -1,0 +1,45 @@
+---
+import { formatMoney } from '../lib/money';
+import { srcset, type PictureSet } from '../lib/images';
+import type { MenuItem } from '../lib/menu-schema';
+
+interface Props {
+  dish: MenuItem;
+  picture: PictureSet;
+}
+
+const { dish, picture } = Astro.props;
+const sizes = '(min-width: 1024px) 280px, (min-width: 768px) 33vw, 50vw';
+const fallback = picture.webp.at(-1)?.src ?? picture.avif[0]?.src;
+---
+
+<article class="product-card" data-category={dish.category}>
+  <picture>
+    <source type="image/avif" srcset={srcset(picture.avif)} sizes={sizes} />
+    <source type="image/webp" srcset={srcset(picture.webp)} sizes={sizes} />
+    <img
+      src={fallback}
+      alt={dish.name}
+      width={picture.width}
+      height={picture.height}
+      loading="lazy"
+      decoding="async"
+    />
+  </picture>
+  <div class="product-info">
+    <h3>{dish.name}</h3>
+    <p class="price">{formatMoney(dish.price)}</p>
+    {
+      dish.available ? (
+        <button type="button" class="add-to-cart-btn" data-add-id={dish.id}>
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M12 5v14M5 12h14" stroke-linecap="round" />
+          </svg>
+          Agregar
+        </button>
+      ) : (
+        <p class="sold-out">Agotado</p>
+      )
+    }
+  </div>
+</article>

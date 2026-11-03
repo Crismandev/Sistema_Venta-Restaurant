@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Grill Master">
+  <rect width="64" height="64" rx="14" fill="#101010"/>
+  <path fill="#FFB300" d="M14 26c0-6 6-10 18-10s18 4 18 10c2 0 4 2 4 4s-2 4-4 4H14c-2 0-4-2-4-4s2-4 4-4z"/>
+  <path fill="#F5C451" d="M16 34h32c1 6-4 12-16 12S15 40 16 34z"/>
+  <path fill="#FFB300" d="M18 46h28c1 4-3 8-14 8S17 50 18 46z"/>
+</svg>

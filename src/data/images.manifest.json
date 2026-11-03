@@ -1,0 +1,609 @@
+{
+  "dishes": {
+    "alitas-bbq": {
+      "avif": [
+        {
+          "src": "/media/alitas-bbq-480.ea5f5e62.avif",
+          "w": 480
+        },
+        {
+          "src": "/media/alitas-bbq-800.643b2145.avif",
+          "w": 800
+        }
+      ],
+      "webp": [
+        {
+          "src": "/media/alitas-bbq-480.7b54e111.webp",
+          "w": 480
+        },
+        {
+          "src": "/media/alitas-bbq-800.e2cae8f1.webp",
+          "w": 800
+        }
+      ],
+      "width": 800,
+      "height": 800
+    },
+    "alitas-picantes": {
+      "avif": [
+        {
+          "src": "/media/alitas-picantes-480.76c8ffb5.avif",
+          "w": 480
+        },
+        {
+          "src": "/media/alitas-picantes-800.b3ab600c.avif",
+          "w": 800
+        }
+      ],
+      "webp": [
+        {
+          "src": "/media/alitas-picantes-480.031d13b0.webp",
+          "w": 480
+        },
+        {
+          "src": "/media/alitas-picantes-800.000ca636.webp",
+          "w": 800
+        }
+      ],
+      "width": 800,
+      "height": 800
+    },
+    "anticuchos": {
+      "avif": [
+        {
+          "src": "/media/anticuchos-480.af8cef6b.avif",
+          "w": 480
+        },
+        {
+          "src": "/media/anticuchos-800.16c9d656.avif",
+          "w": 800
+        }
+      ],
+      "webp": [
+        {
+          "src": "/media/anticuchos-480.98a636e2.webp",
+          "w": 480
+        },
+        {
+          "src": "/media/anticuchos-800.950eb1c4.webp",
+          "w": 800
+        }
+      ],
+      "width": 800,
+      "height": 800
+    },
+    "brocheta-pollo": {
+      "avif": [
+        {
+          "src": "/media/brocheta-pollo-480.9ce9585a.avif",
+          "w": 480
+        },
+        {
+          "src": "/media/brocheta-pollo-800.f4b30aa0.avif",
+          "w": 800
+        }
+      ],
+      "webp": [
+        {
+          "src": "/media/brocheta-pollo-480.6c6f4c36.webp",
+          "w": 480
+        },
+        {
+          "src": "/media/brocheta-pollo-800.025ac9e9.webp",
+          "w": 800
+        }
+      ],
+      "width": 800,
+      "height": 800
+    },
+    "butifarra": {
+      "avif": [
+        {
+          "src": "/media/butifarra-480.a6c57ce0.avif",
+          "w": 480
+        },
+        {
+          "src": "/media/butifarra-800.d6d6cdef.avif",
+          "w": 800
+        }
+      ],
+      "webp": [
+        {
+          "src": "/media/butifarra-480.1697dd2a.webp",
+          "w": 480
+        },
+        {
+          "src": "/media/butifarra-800.a86408a6.webp",
+          "w": 800
+        }
+      ],
+      "width": 800,
+      "height": 800
+    },
+    "cebada": {
+      "avif": [
+        {
+          "src": "/media/cebada-480.70bd8967.avif",
+          "w": 480
+        },
+        {
+          "src": "/media/cebada-800.555e229d.avif",
+          "w": 800
+        }
+      ],
+      "webp": [
+        {
+          "src": "/media/cebada-480.a1a5d34a.webp",
+          "w": 480
+        },
+        {
+          "src": "/media/cebada-800.0db7b6d8.webp",
+          "w": 800
+        }
+      ],
+      "width": 800,
+      "height": 800
+    },
+    "chicha-morada": {
+      "avif": [
+        {
+          "src": "/media/chicha-morada-480.58abe83f.avif",
+          "w": 480
+        },
+        {
+          "src": "/media/chicha-morada-800.32c13b83.avif",
+          "w": 800
+        }
+      ],
+      "webp": [
+        {
+          "src": "/media/chicha-morada-480.7e0f57da.webp",
+          "w": 480
+        },
+        {
+          "src": "/media/chicha-morada-800.8db35678.webp",
+          "w": 800
+        }
+      ],
+      "width": 800,
+      "height": 800
+    },
+    "choripan": {
+      "avif": [
+        {
+          "src": "/media/choripan-480.cdd8a329.avif",
+          "w": 480
+        },
+        {
+          "src": "/media/choripan-800.0596af0d.avif",
+          "w": 800
+        }
+      ],
+      "webp": [
+        {
+          "src": "/media/choripan-480.902813b3.webp",
+          "w": 480
+        },
+        {
+          "src": "/media/choripan-800.763727e8.webp",
+          "w": 800
+        }
+      ],
+      "width": 800,
+      "height": 800
+    },
+    "coca-cola": {
+      "avif": [
+        {
+          "src": "/media/coca-cola-480.731a4b13.avif",
+          "w": 480
+        },
+        {
+          "src": "/media/coca-cola-800.dbcc3f7c.avif",
+          "w": 800
+        }
+      ],
+      "webp": [
+        {
+          "src": "/media/coca-cola-480.5789df6e.webp",
+          "w": 480
+        },
+        {
+          "src": "/media/coca-cola-800.8bbbda78.webp",
+          "w": 800
+        }
+      ],
+      "width": 800,
+      "height": 800
+    },
+    "hamburguesa-clasica": {
+      "avif": [
+        {
+          "src": "/media/hamburguesa-clasica-480.086bb848.avif",
+          "w": 480
+        },
+        {
+          "src": "/media/hamburguesa-clasica-800.5a26656f.avif",
+          "w": 800
+        }
+      ],
+      "webp": [
+        {
+          "src": "/media/hamburguesa-clasica-480.8b36e604.webp",
+          "w": 480
+        },
+        {
+          "src": "/media/hamburguesa-clasica-800.6f0b88cd.webp",
+          "w": 800
+        }
+      ],
+      "width": 800,
+      "height": 800
+    },
+    "hamburguesa-doble": {
+      "avif": [
+        {
+          "src": "/media/hamburguesa-doble-480.894c20d8.avif",
+          "w": 480
+        },
+        {
+          "src": "/media/hamburguesa-doble-800.951f8d5e.avif",
+          "w": 800
+        }
+      ],
+      "webp": [
+        {
+          "src": "/media/hamburguesa-doble-480.8d9df3e2.webp",
+          "w": 480
+        },
+        {
+          "src": "/media/hamburguesa-doble-800.057d675d.webp",
+          "w": 800
+        }
+      ],
+      "width": 800,
+      "height": 800
+    },
+    "hamburguesa-pobre": {
+      "avif": [
+        {
+          "src": "/media/hamburguesa-pobre-480.908641bb.avif",
+          "w": 480
+        },
+        {
+          "src": "/media/hamburguesa-pobre-800.fa8f4d06.avif",
+          "w": 800
+        }
+      ],
+      "webp": [
+        {
+          "src": "/media/hamburguesa-pobre-480.c610dc0a.webp",
+          "w": 480
+        },
+        {
+          "src": "/media/hamburguesa-pobre-800.9f51331e.webp",
+          "w": 800
+        }
+      ],
+      "width": 800,
+      "height": 800
+    },
+    "hamburguesa-pollo": {
+      "avif": [
+        {
+          "src": "/media/hamburguesa-pollo-480.4d48e529.avif",
+          "w": 480
+        },
+        {
+          "src": "/media/hamburguesa-pollo-800.b872c12e.avif",
+          "w": 800
+        }
+      ],
+      "webp": [
+        {
+          "src": "/media/hamburguesa-pollo-480.51570488.webp",
+          "w": 480
+        },
+        {
+          "src": "/media/hamburguesa-pollo-800.6001ea8f.webp",
+          "w": 800
+        }
+      ],
+      "width": 800,
+      "height": 800
+    },
+    "hamburguesa-royal": {
+      "avif": [
+        {
+          "src": "/media/hamburguesa-royal-480.fbee4b4e.avif",
+          "w": 480
+        },
+        {
+          "src": "/media/hamburguesa-royal-800.d78078bf.avif",
+          "w": 800
+        }
+      ],
+      "webp": [
+        {
+          "src": "/media/hamburguesa-royal-480.4a75789c.webp",
+          "w": 480
+        },
+        {
+          "src": "/media/hamburguesa-royal-800.d608f42e.webp",
+          "w": 800
+        }
+      ],
+      "width": 800,
+      "height": 800
+    },
+    "hot-dog": {
+      "avif": [
+        {
+          "src": "/media/hot-dog-480.66da664e.avif",
+          "w": 480
+        },
+        {
+          "src": "/media/hot-dog-800.38d265af.avif",
+          "w": 800
+        }
+      ],
+      "webp": [
+        {
+          "src": "/media/hot-dog-480.a2b7693e.webp",
+          "w": 480
+        },
+        {
+          "src": "/media/hot-dog-800.13b2c281.webp",
+          "w": 800
+        }
+      ],
+      "width": 800,
+      "height": 800
+    },
+    "inca-kola": {
+      "avif": [
+        {
+          "src": "/media/inca-kola-480.3dcb21e3.avif",
+          "w": 480
+        },
+        {
+          "src": "/media/inca-kola-800.8d9371da.avif",
+          "w": 800
+        }
+      ],
+      "webp": [
+        {
+          "src": "/media/inca-kola-480.19d4314a.webp",
+          "w": 480
+        },
+        {
+          "src": "/media/inca-kola-800.da012c77.webp",
+          "w": 800
+        }
+      ],
+      "width": 800,
+      "height": 800
+    },
+    "maracuya": {
+      "avif": [
+        {
+          "src": "/media/maracuya-480.e79a05b5.avif",
+          "w": 480
+        },
+        {
+          "src": "/media/maracuya-800.a0879de5.avif",
+          "w": 800
+        }
+      ],
+      "webp": [
+        {
+          "src": "/media/maracuya-480.90e3b917.webp",
+          "w": 480
+        },
+        {
+          "src": "/media/maracuya-800.c6d45a24.webp",
+          "w": 800
+        }
+      ],
+      "width": 800,
+      "height": 800
+    },
+    "mollejas": {
+      "avif": [
+        {
+          "src": "/media/mollejas-480.b4aadafb.avif",
+          "w": 480
+        },
+        {
+          "src": "/media/mollejas-800.dc68f945.avif",
+          "w": 800
+        }
+      ],
+      "webp": [
+        {
+          "src": "/media/mollejas-480.4a3121ef.webp",
+          "w": 480
+        },
+        {
+          "src": "/media/mollejas-800.6e0b5bfa.webp",
+          "w": 800
+        }
+      ],
+      "width": 800,
+      "height": 800
+    },
+    "papas-cheddar": {
+      "avif": [
+        {
+          "src": "/media/papas-cheddar-480.3983966d.avif",
+          "w": 480
+        },
+        {
+          "src": "/media/papas-cheddar-800.891ec9a0.avif",
+          "w": 800
+        }
+      ],
+      "webp": [
+        {
+          "src": "/media/papas-cheddar-480.5a047dbf.webp",
+          "w": 480
+        },
+        {
+          "src": "/media/papas-cheddar-800.2a57f40e.webp",
+          "w": 800
+        }
+      ],
+      "width": 800,
+      "height": 800
+    },
+    "salchipapa": {
+      "avif": [
+        {
+          "src": "/media/salchipapa-480.6f6b4ffc.avif",
+          "w": 480
+        },
+        {
+          "src": "/media/salchipapa-800.a68ef33c.avif",
+          "w": 800
+        }
+      ],
+      "webp": [
+        {
+          "src": "/media/salchipapa-480.fc305657.webp",
+          "w": 480
+        },
+        {
+          "src": "/media/salchipapa-800.597043c8.webp",
+          "w": 800
+        }
+      ],
+      "width": 800,
+      "height": 800
+    },
+    "salchipollo": {
+      "avif": [
+        {
+          "src": "/media/salchipollo-480.804e8baa.avif",
+          "w": 480
+        },
+        {
+          "src": "/media/salchipollo-800.f671f34b.avif",
+          "w": 800
+        }
+      ],
+      "webp": [
+        {
+          "src": "/media/salchipollo-480.122b1600.webp",
+          "w": 480
+        },
+        {
+          "src": "/media/salchipollo-800.fe9a909c.webp",
+          "w": 800
+        }
+      ],
+      "width": 800,
+      "height": 800
+    },
+    "sanguche-lomo": {
+      "avif": [
+        {
+          "src": "/media/sanguche-lomo-480.0e6ac206.avif",
+          "w": 480
+        },
+        {
+          "src": "/media/sanguche-lomo-800.32227c84.avif",
+          "w": 800
+        }
+      ],
+      "webp": [
+        {
+          "src": "/media/sanguche-lomo-480.e6d9f89e.webp",
+          "w": 480
+        },
+        {
+          "src": "/media/sanguche-lomo-800.0d7d42ff.webp",
+          "w": 800
+        }
+      ],
+      "width": 800,
+      "height": 800
+    },
+    "sanguche-pollo": {
+      "avif": [
+        {
+          "src": "/media/sanguche-pollo-480.b2a4c610.avif",
+          "w": 480
+        },
+        {
+          "src": "/media/sanguche-pollo-800.9f0aaabc.avif",
+          "w": 800
+        }
+      ],
+      "webp": [
+        {
+          "src": "/media/sanguche-pollo-480.195b0e14.webp",
+          "w": 480
+        },
+        {
+          "src": "/media/sanguche-pollo-800.d0192c7a.webp",
+          "w": 800
+        }
+      ],
+      "width": 800,
+      "height": 800
+    },
+    "tequenos": {
+      "avif": [
+        {
+          "src": "/media/tequenos-480.095c52cc.avif",
+          "w": 480
+        },
+        {
+          "src": "/media/tequenos-800.cdf7d920.avif",
+          "w": 800
+        }
+      ],
+      "webp": [
+        {
+          "src": "/media/tequenos-480.42b3e466.webp",
+          "w": 480
+        },
+        {
+          "src": "/media/tequenos-800.d22fe23e.webp",
+          "w": 800
+        }
+      ],
+      "width": 800,
+      "height": 800
+    }
+  },
+  "hero": {
+    "avif": [
+      {
+        "src": "/media/hero-800.cb52f732.avif",
+        "w": 800
+      },
+      {
+        "src": "/media/hero-1400.44ced38a.avif",
+        "w": 1400
+      }
+    ],
+    "webp": [
+      {
+        "src": "/media/hero-800.4cfbaf47.webp",
+        "w": 800
+      },
+      {
+        "src": "/media/hero-1400.c9ebed8d.webp",
+        "w": 1400
+      }
+    ],
+    "width": 1400,
+    "height": 788
+  },
+  "og": {
+    "src": "/media/og-1200.35b53d8b.jpg",
+    "width": 1200,
+    "height": 630
+  }
+}
